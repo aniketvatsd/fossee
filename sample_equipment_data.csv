@@ -1,0 +1,51 @@
+Equipment Name,Type,Flowrate,Pressure,Temperature
+Pump-001,Centrifugal Pump,150.5,12.3,45.2
+Pump-002,Centrifugal Pump,145.8,11.9,44.8
+Pump-003,Positive Displacement Pump,85.2,18.5,52.3
+Valve-001,Gate Valve,0,15.2,48.5
+Valve-002,Ball Valve,0,14.8,47.2
+Valve-003,Check Valve,0,16.1,49.8
+Valve-004,Butterfly Valve,0,13.5,46.0
+HX-001,Shell and Tube Heat Exchanger,200.3,8.5,85.6
+HX-002,Plate Heat Exchanger,175.2,7.8,78.4
+HX-003,Shell and Tube Heat Exchanger,195.8,9.2,82.1
+Compressor-001,Centrifugal Compressor,500.2,35.5,120.5
+Compressor-002,Reciprocating Compressor,320.8,42.3,135.2
+Reactor-001,CSTR,0,25.6,180.5
+Reactor-002,PFR,0,28.3,195.2
+Reactor-003,Batch Reactor,0,22.1,165.8
+Column-001,Distillation Column,450.2,5.2,105.3
+Column-002,Absorption Column,380.5,4.8,95.6
+Column-003,Stripping Column,420.8,5.5,110.2
+Tank-001,Storage Tank,0,1.2,25.5
+Tank-002,Process Tank,0,2.5,35.8
+Tank-003,Mixing Tank,0,3.2,42.1
+Blower-001,Centrifugal Blower,800.5,2.8,55.2
+Blower-002,Positive Displacement Blower,650.3,3.5,62.8
+Filter-001,Bag Filter,120.5,4.2,38.5
+Filter-002,Cartridge Filter,95.8,3.8,35.2
+Filter-003,Sand Filter,150.2,5.5,28.6
+Separator-001,Cyclone Separator,280.5,6.2,75.8
+Separator-002,Gravity Separator,0,3.5,45.2
+Separator-003,Centrifugal Separator,350.8,8.5,68.5
+Dryer-001,Rotary Dryer,180.5,2.2,145.8
+Dryer-002,Spray Dryer,220.3,3.5,165.2
+Evaporator-001,Falling Film Evaporator,95.2,4.8,92.5
+Evaporator-002,Rising Film Evaporator,88.5,5.2,98.3
+Mixer-001,Static Mixer,450.2,8.5,55.2
+Mixer-002,Agitated Vessel,0,5.2,48.5
+Crusher-001,Jaw Crusher,0,0,35.2
+Crusher-002,Cone Crusher,0,0,42.8
+Conveyor-001,Belt Conveyor,0,0,28.5
+Conveyor-002,Screw Conveyor,0,0,32.1
+Pump-004,Submersible Pump,125.8,10.5,38.2
+Pump-005,Gear Pump,95.2,22.5,48.5
+Valve-005,Control Valve,0,18.5,52.3
+Valve-006,Relief Valve,0,45.2,55.8
+HX-004,Air Cooled Heat Exchanger,185.5,6.2,72.5
+HX-005,Double Pipe Heat Exchanger,65.8,9.8,68.2
+Compressor-003,Screw Compressor,420.5,38.2,128.5
+Reactor-004,Fluidized Bed Reactor,0,15.8,225.5
+Column-004,Packed Column,395.2,4.5,88.5
+Tank-004,Pressure Vessel,0,25.5,85.2
+Filter-004,Membrane Filter,75.5,12.5,32.5
